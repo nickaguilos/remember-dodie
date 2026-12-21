@@ -392,9 +392,9 @@ footer span {
 	display: block;
 
 	@media screen and (min-width: 800px) {
-		width: 500px;
-        left: 30%;
-		top: -109px;
+		width: 700px;
+        left: 0;
+        top: -200px;
 	}
 }
 
